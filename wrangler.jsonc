@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "hi-shortener",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-04",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "hi-shortener-db",
+      "database_id": "7e8083d5-58f9-46af-94a6-5982e1ffadfe",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "routes": [
+    {
+      "pattern": "hi.kuyacarlo.dev",
+      "custom_domain": true
+    }
+  ]
+}
